@@ -1,0 +1,54 @@
+# Voting Management System - .gitignore
+
+# Compiled class files
+*.class
+*.jar
+*.war
+*.ear
+
+# Maven
+target/
+!.mvn/wrapper/maven-wrapper.jar
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+
+# Database files (runtime generated)
+*.db
+*.sqlite
+voting_system.db
+
+# IDE files
+.idea/
+*.iml
+*.ipr
+*.iws
+.classpath
+.project
+.settings/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# OS generated
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Log files
+*.log
+logs/
+
+# Test reports
+surefire-reports/
+
+# JaCoCo coverage
+jacoco.exec
+
+# Build artifacts
+*.zip
+dist/
